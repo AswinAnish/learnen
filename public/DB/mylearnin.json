@@ -1,0 +1,32 @@
+{
+  "myLearning": [
+    {
+      "id": 1,
+      "courseId": 1,
+      "title": "Complete Web Development Bootcamp",
+      "instructor": "Dr. Angela Yu",
+      "progress": 65,
+      "lastAccessed": "2024-01-15",
+      "thumbnail": "https://via.placeholder.com/400x225"
+    },
+    {
+      "id": 2,
+      "courseId": 3,
+      "title": "UI/UX Design Fundamentals",
+      "instructor": "Sarah Johnson",
+      "progress": 30,
+      "lastAccessed": "2024-01-14",
+      "thumbnail": "https://via.placeholder.com/400x225"
+    },
+    {
+      "id": 3,
+      "courseId": 5,
+      "title": "React - The Complete Guide",
+      "instructor": "Maximilian Schwarzmüller",
+      "progress": 85,
+      "lastAccessed": "2024-01-16",
+      "thumbnail": "https://via.placeholder.com/400x225"
+    }
+  ]
+}
+
